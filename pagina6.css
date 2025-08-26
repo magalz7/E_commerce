@@ -1,0 +1,73 @@
+header{
+    margin-top: 0;
+    background-color: #0A0F1A;
+    display: flex;
+    width: 100%;
+    height: 10vh;
+}
+.logo{
+    height: 10vh;
+}
+body{
+    margin: 0;
+}
+.pesquisar{
+    margin-left: 34%;
+    height: 4vh;
+    width: 23%;
+    margin-top: 2%;
+    position: absolute;
+}
+.profile{
+    margin-left: 80%;
+}
+.login{
+    color: #1578D5;
+    font-size: 25px;
+}
+.cima{
+    height: 80px;
+    background-color: #1578D5;
+    display: flex;
+    justify-content: space-around;
+    margin-top: 30px;
+}
+a{
+    font-size: 20px;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    margin-top: 28px;
+}
+.loge{
+    color: #1578D5;
+    margin-left: 47%;
+    margin-top: 3%;
+    font-size: 150%;
+}
+.container{
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #1578D5;
+    
+}
+    
+.btn{
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 3%;
+    
+}
+
+.btn button{
+    color: #1578D5;
+    width: 15%;
+}
+
+    
